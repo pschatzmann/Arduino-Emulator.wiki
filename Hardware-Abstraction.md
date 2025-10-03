@@ -2,9 +2,9 @@
 
 We are using wrapper classes to provide a flexible, configurable functionality for
 
-- SPI (SPIWrapper with the default object SPI)
-- I2C (I2CWrapper with the default object Wire)
-- GPIO (GPIOWrapper with the default object GPIO)
+- SPI ([SPIWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_s_p_i_wrapper.html) with the default object SPI)
+- I2C ([I2CWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_i2_c_wrapper.html) with the default object Wire)
+- GPIO ([GPIOWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_g_p_i_o_wrapper.html) with the default object GPIO)
 
 In addition we provide the following initialization classes / objects to set up some consistent szenarios accross these objects:
 
