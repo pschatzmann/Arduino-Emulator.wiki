@@ -17,6 +17,8 @@ If you compile with -DUSE_PI then RPI.begin() is called automatically which will
 
 If you compile with -DUSE_REMOTE then Remote.begin() is called automatically which will set the SPI, I2C and GPIO to use communication via UDP.
 
+If you omit any of the above, we just use a dummy implementation where you can call all available methods on the objects but w/o any impact.
+
 ### Assigning Individual Functionality
 
 This provides you with a lot of flexibility, since you can call this functionality in the sketch as well: e.g. calling Remote.begin() in the sketch switches the SPI, I2C and GPIO to using Serial communication via UDP even when compiled with -USE_RPI. In addition you can configure SPI, I2C or GPIO individually:
