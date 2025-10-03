@@ -36,7 +36,7 @@ The remote API uses UDP by default, but you can use any Stream class provided by
 
 E.g. the following
 ```C++
-Remote.begin(Serial); // initialize Remote  w/o updating GPIO, SPI and I2C
+Remote.begin(Serial); // initialize Remote for GPIO, SPI and I2C
 ```
 will using Serial to communicate state changes.
 
