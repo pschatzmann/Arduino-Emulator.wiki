@@ -2,14 +2,14 @@
 
 We are using wrapper classes to provide a flexible, configurable functionality for
 
-- SPI (SPIWrapper with default object SPI)
-- I2C (I2CWrapper with default object Wire)
-- GPIO (GPIOWrapper with default object GPIO)
+- SPI (SPIWrapper with the default object SPI)
+- I2C (I2CWrapper with the default object Wire)
+- GPIO (GPIOWrapper with the default object GPIO)
 
 In addition we provide the following initialization classes / objects to set up some consistent szenarios:
 
-- HardwareSetupRPI with default object RPI
-- HardwareSetupRemote with default object Remote
+- HardwareSetupRPI with the default object RPI
+- HardwareSetupRemote with the default object Remote
 
 If you compile with -DUSE_PI then RPI.begin() is called automatically which will set the SPI, I2C and GPIO to use Linux API provided by the Raspberry PI.
 
