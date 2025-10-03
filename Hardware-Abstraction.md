@@ -13,9 +13,9 @@ In addition we provide the following initialization classes / objects to set up 
 
 ### Impact of Compile Options
 
-If you compile with -DUSE_PI then RPI.begin() is called automatically which will set the SPI, I2C and GPIO to use Linux API provided by the Raspberry PI.
+If you compile with __-DUSE_PI__ then __RPI.begin()__ is called automatically which will set the SPI, I2C and GPIO to use Linux API provided by the Raspberry PI.
 
-If you compile with -DUSE_REMOTE then Remote.begin() is called automatically which will set the SPI, I2C and GPIO to use communication via UDP.
+If you compile with __-DUSE_REMOTE__ then __Remote.begin()__ is called automatically which will set the SPI, I2C and GPIO to use communication via UDP.
 
 If you omit any of the above, we just use a dummy implementation where you can call all available methods on the objects but w/o any impact.
 
