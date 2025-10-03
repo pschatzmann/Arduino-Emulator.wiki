@@ -2,9 +2,9 @@
 
 We are using wrapper classes to provide a flexible, configurable functionality for
 
-- SPI (default object SPI)
-- I2C (default object Wire)
-- GPIO (default object GPIO)
+- SPI (SPIWrapper with default object SPI)
+- I2C (I2CWrapper with default object Wire)
+- GPIO (GPIOWrapper with default object GPIO)
 
 In addition we provide the following initialization classes / objects to set up some consistent szenarios:
 
