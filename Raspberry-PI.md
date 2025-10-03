@@ -1,3 +1,12 @@
+## Preconditions
+You can run this emulator on an Rasperry PI
+
+- make sure that the -DUSE_RPI cmake option is set to ON
+- install libgpiod-dev (sudo apt install libgpiod-dev)
+- activate SPI and I2C with raspi-config
+
+## Pinout
+
 The Raspberry PI is using Linux and provides the following pins:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/fda05d5a-36b6-44a4-9646-d071591a1c66" />
