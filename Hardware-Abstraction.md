@@ -6,7 +6,7 @@ We are using wrapper classes to provide a flexible, configurable functionality f
 - I2C (I2CWrapper with the default object Wire)
 - GPIO (GPIOWrapper with the default object GPIO)
 
-In addition we provide the following initialization classes / objects to set up some consistent szenarios:
+In addition we provide the following initialization classes / objects to set up some consistent szenarios accross these objects:
 
 - HardwareSetupRPI with the default object RPI
 - HardwareSetupRemote with the default object Remote
