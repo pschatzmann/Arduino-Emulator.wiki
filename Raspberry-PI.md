@@ -10,8 +10,5 @@ You must set the -DUSE_RPI=ON. E.g:
 cmake -DUSE_RPI=ON -DUSE_HTTPS=OFF -DCMAKE_BUILD_TYPE=Debug ..
 ```
 
-### Examples
-
-The [specific examples](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/raspberry-pi) for the Raspberry PI can be found in the examples directory.
 
 
