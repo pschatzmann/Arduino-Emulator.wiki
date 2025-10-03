@@ -31,6 +31,17 @@ SPI.setSource(Remote.getSPI()); // Exchange SPI via UDP
 I2C.setSoruce(nullptr); // Dummy I2C where functions calls don't have any impact
 
 ```
+### Remote API with Custom Stream
+The remote API uses UDP by default, but you can use any Stream class provided by Arduino.
+
+E.g. the following
+```C++
+Remote.begin(Serial); // initialize Remote  w/o updating GPIO, SPI and I2C
+```
+will using Serial to communicate state changes.
+
+
+
 
 
 
