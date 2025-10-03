@@ -26,9 +26,9 @@ This setup provides you with a lot of flexibility, since you can call this funct
 ```C++
 RPI.begin(false); // initialize RPI w/o updating GPIO, SPI and I2C
 Remote.begin(false); // initialize Remote  w/o updating GPIO, SPI and I2C
-GPIO.setSource(RPI.getGPIO()); // use Raspberry PI API for GPIO
-SPI.setSource(Remote.getSPI()); // Exchange SPI via UDP
-I2C.setSoruce(nullptr); // Dummy I2C where functions calls don't have any impact
+GPIO.setGPIO(RPI.getGPIO()); // use Raspberry PI API for GPIO
+SPI.setSPI(Remote.getSPI()); // Exchange SPI via UDP
+I2C.setI2C(nullptr); // Dummy I2C where functions calls don't have any impact
 
 ```
 ### Remote API with Custom Stream
