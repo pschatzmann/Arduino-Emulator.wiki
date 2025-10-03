@@ -1,1 +1,35 @@
-xx
+### Overview
+
+We are using wrapper classes to provide a flexible, configurable functionality for
+
+- SPI (default object SPI)
+- I2C (default object Wire)
+- GPIO (default object GPIO)
+
+In addition we provide the following initialization classes / objects to set up some consistent szenarios:
+
+- HardwareSetupRPI with default object RPI
+- HardwareSetupRemote with default object Remote
+
+If you compile with -DUSE_PI then RPI.begin() is called automatically which will set the SPI, I2C and GPIO to use Linux API provided by the Raspberry PI.
+
+If you compile with -DUSE_REMOTE then Remote.begin() is called automatically which will set the SPI, I2C and GPIO to use communication via UDP.
+
+### Assigning Individual Functionality
+
+This provides you with a lot of flexibility, since you can call this functionality in the sketch as well: e.g. calling Remote.begin() in the sketch switches the SPI, I2C and GPIO to using Serial communication via UDP even when compiled with -USE_RPI. In addition you can configure SPI, I2C or GPIO individually:
+
+```C++
+RPI.begin(false); // initialize RPI w/o updating GPIO, SPI and I2C
+Remote.begin(false); // initialize Remote  w/o updating GPIO, SPI and I2C
+GPIO.setSource(RPI.getGPIO()); // use Raspberry PI API for GPIO
+SPI.setSource(Remote.getSPI()); // Exchange SPI via UDP
+I2C.setSoruce(nullptr); // Dummy I2C where functions calls don't have any impact
+
+```
+
+
+
+
+
+    
