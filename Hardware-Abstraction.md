@@ -11,6 +11,8 @@ In addition we provide the following initialization classes / objects to set up 
 - HardwareSetupRPI with the default object RPI
 - HardwareSetupRemote with the default object Remote
 
+### Impact of Compile Options
+
 If you compile with -DUSE_PI then RPI.begin() is called automatically which will set the SPI, I2C and GPIO to use Linux API provided by the Raspberry PI.
 
 If you compile with -DUSE_REMOTE then Remote.begin() is called automatically which will set the SPI, I2C and GPIO to use communication via UDP.
