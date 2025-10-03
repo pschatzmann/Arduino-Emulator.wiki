@@ -1,2 +1,2 @@
-- The GPIO/SPI/I2C API Integration
+- The GPIO/SPI/I2C API Hardware Abstraction
 - [Raspberry PI](https://github.com/pschatzmann/Arduino-Emulator/wiki/Raspberry-PI)
