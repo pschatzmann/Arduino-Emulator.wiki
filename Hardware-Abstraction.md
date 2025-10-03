@@ -21,7 +21,7 @@ If you omit any of the above, we just use a dummy implementation where you can c
 
 ### Assigning Individual Functionality
 
-This provides you with a lot of flexibility, since you can call this functionality in the sketch as well: e.g. calling Remote.begin() in the sketch switches the SPI, I2C and GPIO to using Serial communication via UDP even when compiled with -USE_RPI. In addition you can configure SPI, I2C or GPIO individually:
+This setup provides you with a lot of flexibility, since you can call this functionality in the sketch as well: e.g. calling Remote.begin() in the sketch switches the SPI, I2C and GPIO to using Serial communication via UDP even when compiled with -USE_RPI. In addition you can configure SPI, I2C or GPIO individually:
 
 ```C++
 RPI.begin(false); // initialize RPI w/o updating GPIO, SPI and I2C
