@@ -10,5 +10,12 @@ You must set the -DUSE_RPI=ON. E.g:
 cmake -DUSE_RPI=ON -DUSE_HTTPS=OFF -DCMAKE_BUILD_TYPE=Debug ..
 ```
 
+### Blink Sketch
+
+Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/blink/blink.ino)
+
+<img width="1109" height="122" alt="image" src="https://github.com/user-attachments/assets/f542afde-dfe2-4ba6-915d-4fd0aa9f79ef" />
+
+
 
 
