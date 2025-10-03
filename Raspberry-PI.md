@@ -11,6 +11,7 @@ cmake -DUSE_RPI=ON -DUSE_HTTPS=OFF -DCMAKE_BUILD_TYPE=Debug ..
 ```
 
 ### Blink Sketch
+In linux we can use the HardwareGPIO_RPI class: by default the device gpiochip0. If you want to use another one, you can indicate it in the constructor of HardwareGPIO_RPI;
 
 Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/blink/blink.ino)
 
