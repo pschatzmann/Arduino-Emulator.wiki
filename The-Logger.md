@@ -2,6 +2,7 @@ The emulator contains a logger that uses the [ArduinoLogger](https://pschatzmann
 To set the output stream to Serial and log level to Warning you call:
 
 ```C++
+Serial.begin(115200); // Start serial communication at 115200 baud
 Logger.begin(Serial, ArduinoLogger::Warning);
 ```
 The following levels are supported: Debug, Info, Warning, Error
