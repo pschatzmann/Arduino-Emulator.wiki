@@ -20,7 +20,7 @@ cmake -DUSE_RPI=ON ..
 ```
 
 ### Blink Sketch
-In linux we can use the HardwareGPIO_RPI class: by default the device gpiochip0 is used. If you want to use another device, you can indicate it in the constructor of HardwareGPIO_RPI;
+In linux we can use the [HardwareGPIO_RPI](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_hardware_g_p_i_o___r_p_i.html) class: by default the device gpiochip0 is used. If you want to use another device, you can indicate it in the constructor of HardwareGPIO_RPI;
 
 Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/blink/blink.ino)
 
@@ -28,7 +28,7 @@ Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzman
 
 ### SPI Sketch
 
-In linux we can use the HardwareSPI_RPI class: by default the device "/dev/spidev0.0" is used. If you want to use another device, you can indicate it in the constructor of HardwareSPI_RPI;
+In Linux we can use the [HardwareSPI_RPI](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_hardware_s_p_i___r_p_i.html) class: by default the device "/dev/spidev0.0" is used. If you want to use another device, you can indicate it in the constructor of HardwareSPI_RPI;
 
 Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/spi/spi.ino)
 
