@@ -7,7 +7,8 @@ arduino_library(sam "https://github.com/pschatzmann/arduino-SAM")
 ```
 Alternatively you can point to an existing directory.
 
-After this you can add sam in the target_link_libraries command. 
+After this you can add __sam__ in the __target_link_libraries__ command. 
+
 A [complete example](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/using-arduino-library) can is available in the examples directory.
 
 
