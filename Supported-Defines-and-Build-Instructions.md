@@ -10,7 +10,7 @@ You can activate/deactivate some functionality with the help of the following de
 
 ## Installation & Build instructions
 
-Execute the following commends in the root of the Arduino-Emulator:
+Execute the following commends in the root where you want to have the project installed:
 
 ```Bash
 git clone --recurse-submodules https://github.com/pschatzmann/Arduino-Emulator
