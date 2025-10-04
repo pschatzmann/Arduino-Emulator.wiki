@@ -277,7 +277,17 @@ endif()
 
 CMake provides several ways to include external libraries from GitHub repositories:
 
-#### Method 1: FetchContent (Recommended for CMake 3.14+)
+#### Method 1: Using the Arduino Library Function
+For Arduino-style libraries, use the project's custom function:
+```cmake
+# This automatically clones and sets up the library
+arduino_library(MyLib "https://github.com/user/arduino-library.git" TAG v1.0.0)
+
+# Use in your sketch
+arduino_sketch(my_sketch main.ino LIBRARIES MyLib)
+```
+
+#### Method 2: FetchContent (Recommended for CMake 3.14+)
 ```cmake
 include(FetchContent)
 
@@ -295,7 +305,7 @@ FetchContent_MakeAvailable(json)
 target_link_libraries(my_target nlohmann_json::nlohmann_json)
 ```
 
-#### Method 2: ExternalProject (For complex builds)
+#### Method 3: ExternalProject (For complex builds)
 ```cmake
 include(ExternalProject)
 
@@ -309,7 +319,7 @@ ExternalProject_Add(
 )
 ```
 
-#### Method 3: Git Submodules + add_subdirectory
+#### Method 4: Git Submodules + add_subdirectory
 ```bash
 # Add as submodule
 git submodule add https://github.com/user/library.git external/library
@@ -317,16 +327,6 @@ git submodule add https://github.com/user/library.git external/library
 # In CMakeLists.txt
 add_subdirectory(external/library)
 target_link_libraries(my_target library_target)
-```
-
-#### Method 4: Using the Arduino Library Function
-For Arduino-style libraries, use the project's custom function:
-```cmake
-# This automatically clones and sets up the library
-arduino_library(MyLib "https://github.com/user/arduino-library.git" TAG v1.0.0)
-
-# Use in your sketch
-arduino_sketch(my_sketch main.ino LIBRARIES MyLib)
 ```
 
 ## Best Practices
