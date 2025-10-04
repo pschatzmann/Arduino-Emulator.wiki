@@ -1,5 +1,5 @@
 I am providing a cmake include that makes the use of __Arduino libraries__ quite simple. 
-Here is how you define a library that will be installed from github:
+Here is an example how you define a library that will be installed from github:
 ```cmake
 # add the arduino-SAM library
 include(${CMAKE_SOURCE_DIR}/ArduinoLibrary.cmake)
