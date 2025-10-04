@@ -5,7 +5,7 @@ You can also use [xeus-cling](https://github.com/jupyter-xeus/xeus-cling) as a r
 
 Here is a quick demo:
 
-- [Setup](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/jupyter/examples/jupyter/01-Setup.ipynb)
+- [Setup](https://github.com/pschatzmann/Arduino-Emulator/blob/main/examples/jupyter/01-Setup.ipynb)
 - [Introduction into some Basic Commands](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/jupyter/examples/jupyter/02-BasicCommands.ipynb)
 - [The Network Stack](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/jupyter/examples/jupyter/03-Network.ipynb)
 - [Using Pins](https://github.com/pschatzmann/Arduino-Emulator/tree/main/examples/jupyter/examples/jupyter/04-Pins.ipynb)
