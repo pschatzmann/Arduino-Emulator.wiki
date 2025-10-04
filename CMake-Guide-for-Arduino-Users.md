@@ -124,6 +124,10 @@ cmake --build build --target blink
 
 # Build with multiple cores
 cmake --build build -j 8
+
+# Build with Debug Symbols
+cmake -DCMAKE_BUILD_TYPE=Debug 
+
 ```
 
 ### 3. Run Your Program
