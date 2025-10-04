@@ -104,7 +104,7 @@ arduino_library(<name> <path_or_url> [TAG <git_tag>])
 arduino_library(SAM "https://github.com/pschatzmann/arduino-SAM")
 
 # With specific git tag/branch
-arduino_library(AudioTools "https://github.com/pschatzmann/arduino-audio-tools" TAG v0.9.6)
+arduino_library(SAM "https://github.com/pschatzmann/arduino-SAM" TAG main)
 
 # From local path
 arduino_library(MyLibrary "/path/to/local/library")
