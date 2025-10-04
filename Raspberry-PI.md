@@ -16,7 +16,7 @@ The Raspberry PI is using Linux and provides the following pins:
 You can set the -DUSE_RPI=ON option to activate the Linux API E.g:
 
 ```bash
-cmake -DUSE_RPI=ON -DUSE_HTTPS=OFF -DCMAKE_BUILD_TYPE=Debug ..
+cmake -DUSE_RPI=ON ..
 ```
 
 ### Blink Sketch
