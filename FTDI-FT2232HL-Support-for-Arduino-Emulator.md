@@ -1,6 +1,6 @@
 Warning: this functionality is __experimental and not fully tested__. Please provide some feed back to confirm what's working and what's not!
 
-This directory contains the implementation for FTDI FT2232HL support in the Arduino Emulator, providing GPIO, SPI, and I2C functionality through USB.
+I have implemented FTDI FT2232HL support in the Arduino Emulator, which is providing GPIO, SPI, and I2C functionality through USB.
 
 ![alt text](image.png)
 
