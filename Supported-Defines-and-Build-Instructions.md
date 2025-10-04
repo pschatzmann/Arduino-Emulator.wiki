@@ -8,7 +8,7 @@ You can activate/deactivate some functionality with the help of the following de
 - __SKIP_HARDWARE_SETUP__: deactivate all GPIO/SPI/I2C implementations
 - __SKIP_HARDWARE_WIFI__: deactivate WiFi
 
-## Build instructions
+## Installation & Build instructions
 
 Execute the following commends in the root of the Arduino-Emulator:
 
