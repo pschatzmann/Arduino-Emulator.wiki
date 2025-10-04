@@ -1,4 +1,3 @@
-# CMake Guide for Arduino Users
 
 ## What is CMake?
 
