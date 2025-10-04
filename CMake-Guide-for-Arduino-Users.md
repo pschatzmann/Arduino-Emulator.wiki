@@ -80,13 +80,6 @@ arduino_sketch(blink blink.ino)
 # Sketch with additional libraries
 arduino_sketch(sensor_project sensor.ino LIBRARIES SAM)
 
-# Sketch with compile definitions
-arduino_sketch(wifi_demo wifi.ino)
-
-# Complex example
-arduino_sketch(my_project main.ino 
-    LIBRARIES arduino-SAM SdFat 
-    DEFINITIONS USE_SD_CARD VERBOSE_LOGGING)
 ```
 
 ### `arduino_library()` Function
