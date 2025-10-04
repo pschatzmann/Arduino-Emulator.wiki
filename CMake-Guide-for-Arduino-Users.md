@@ -78,7 +78,7 @@ arduino_sketch(<name> <ino_file> [LIBRARIES <lib1> <lib2>] [DEFINITIONS <def1> <
 arduino_sketch(blink blink.ino)
 
 # Sketch with additional libraries
-arduino_sketch(sensor_project sensor.ino LIBRARIES Wire SPI)
+arduino_sketch(sensor_project sensor.ino LIBRARIES SAM)
 
 # Sketch with compile definitions
 arduino_sketch(wifi_demo wifi.ino)
