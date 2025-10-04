@@ -5,4 +5,4 @@ To set the output stream to Serial and log level to Warning you call:
 Serial.begin(115200); // Start serial communication at 115200 baud
 Logger.begin(Serial, ArduinoLogger::Warning);
 ```
-The following levels are supported: Debug, Info, Warning, Error
+The following levels are supported: __Debug, Info, Warning, Error__
