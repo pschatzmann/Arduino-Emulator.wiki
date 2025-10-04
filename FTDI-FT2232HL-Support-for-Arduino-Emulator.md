@@ -2,7 +2,7 @@ __Warning__: this functionality is __experimental and not fully tested__. Please
 
 I have implemented FTDI support (for the FT2232HL) in the Arduino Emulator, which is providing GPIO, SPI, and I2C functionality through USB.
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/68cdae82-ce90-45d3-a387-287f73eb14de" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/68cdae82-ce90-45d3-a387-287f73eb14de" />
 
 ## Overview
 
