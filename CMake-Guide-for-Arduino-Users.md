@@ -81,7 +81,7 @@ arduino_sketch(blink blink.ino)
 arduino_sketch(sensor_project sensor.ino LIBRARIES Wire SPI)
 
 # Sketch with compile definitions
-arduino_sketch(wifi_demo wifi.ino DEFINITIONS USE_HTTPS DEBUG=1)
+arduino_sketch(wifi_demo wifi.ino)
 
 # Complex example
 arduino_sketch(my_project main.ino 
