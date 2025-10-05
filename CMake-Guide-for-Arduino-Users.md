@@ -234,7 +234,7 @@ cmake -DUSE_RPI=ON -DUSE_HTTPS=ON ..
 
 3. **Create CMakeLists.txt:**
    ```cmake
-   cmake_minimum_required(VERSION 3.11...3.19)
+   cmake_minimum_required(VERSION 3.11)
    
    # Use the arduino_sketch function
    arduino_sketch(my_project my_project.ino)
