@@ -256,12 +256,14 @@ cmake -DUSE_RPI=ON -DUSE_HTTPS=ON ..
 
 ### Common Commands for Troubleshooting
 
+Run the following commands from inside the build directory:
+
 ```bash
 # See all available targets
-cmake --build build --target help
+cmake --build . --target help
 
 # Verbose build output
-cmake --build build --verbose
+cmake --build . --verbose
 
 # See all CMake variables (configure from the build directory)
 # from project root:
