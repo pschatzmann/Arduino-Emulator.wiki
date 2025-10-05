@@ -1,8 +1,8 @@
 ## Preconditions
 You can run this emulator on an Rasperry PI
 
-- make sure that the -DUSE_RPI cmake option is set to ON
 - install libgpiod-dev (sudo apt install libgpiod-dev)
+- make sure that the -DUSE_RPI cmake option is set to ON
 
 ## Pinout
 
