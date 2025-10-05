@@ -12,7 +12,7 @@ The Raspberry PI is using Linux and provides the following pins:
 
 ### Compile Options
 
-You can set the -DUSE_RPI=ON option to activate the Linux API E.g:
+You need to set the -DUSE_RPI=ON option to activate the Linux API E.g:
 
 ```bash
 cmake -DUSE_RPI=ON ..
