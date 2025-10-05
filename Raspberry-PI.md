@@ -29,7 +29,7 @@ Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzman
 
 - activate SPI with raspi-config
 
-Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/spi/spi.ino)
+By default the "/dev/spidev0.0" device is used. Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/spi/spi.ino)
 
 <img width="648" height="483" alt="image" src="https://github.com/user-attachments/assets/61d6e5e8-d494-4904-a65b-d77b3fa1c878" />
 
