@@ -103,37 +103,39 @@ arduino_library(SAM "https://github.com/pschatzmann/arduino-SAM" TAG main)
 arduino_library(MyLibrary "/path/to/local/library")
 ```
 
-## Basic CMake Workflow
+## Basic CMake Workflow (build from a build directory)
 
-### 1. Configure the Project
+The recommended pattern is an out-of-source build inside a `build` directory. From your project root:
 
 ```bash
-cmake -B build -S .
+# create and enter the build directory
+mkdir -p build
+cd build
+
+# Configure the project (run CMake from inside the build directory)
+# Add any -D options (example: -DCMAKE_BUILD_TYPE=Debug -DUSE_RPI=ON)
+cmake ..
 ```
 
-This creates a `build` directory and generates build files.
+This generates the native build files (Makefiles, Ninja files, Visual Studio projects, ...).
 
-### 2. Build the Project
+Build from the same `build` directory:
 
 ```bash
 # Build everything
-cmake --build build
+cmake --build .
 
-# Build specific target
-cmake --build build --target blink
+# Build a specific target (example: blink)
+cmake --build . --target blink
 
-# Build with multiple cores
-cmake --build build -j 8
+# Parallel build (use multiple cores)
+cmake --build . -j 8
 
-# Build with Debug Symbols
-cmake -DCMAKE_BUILD_TYPE=Debug 
 
-```
-
-### 3. Run Your Program
+Run the produced binary from the `build` directory (path is relative to `build`):
 
 ```bash
-./build/examples/blink/blink
+./examples/blink/blink
 ```
 
 ## Common CMake Commands
@@ -183,17 +185,25 @@ target_include_directories(my_library PUBLIC include/)
 This Arduino Emulator project provides several build options:
 
 ```bash
+# Configure from the `build` directory using `cmake ..` and pass -D options to enable features.
+# create and enter the build directory first:
+mkdir -p build
+cd build
+
 # Enable Raspberry Pi support
-cmake -B build -S . -DUSE_RPI=ON
+cmake -DUSE_RPI=ON ..
 
 # Enable HTTPS support
-cmake -B build -S . -DUSE_HTTPS=ON
+cmake -DUSE_HTTPS=ON ..
 
 # Enable remote API support
-cmake -B build -S . -DUSE_REMOTE=ON
+cmake -DUSE_REMOTE=ON ..
+
+# Enable FTDI support 
+cmake -DUSE_FTDI=ON ..
 
 # Combine multiple options
-cmake -B build -S . -DUSE_RPI=ON -DUSE_HTTPS=ON
+cmake -DUSE_RPI=ON -DUSE_HTTPS=ON ..
 ```
 
 ## Example: Creating a New Arduino Sketch
@@ -253,11 +263,13 @@ cmake --build build --target help
 # Verbose build output
 cmake --build build --verbose
 
-# See all CMake variables
-cmake -B build -S . -LH
+# See all CMake variables (configure from the build directory)
+# from project root:
+mkdir -p build && cd build
+cmake -LH ..
 
 # Clean and rebuild
-rm -rf build && cmake -B build -S . && cmake --build build
+rm -rf build && mkdir -p build && cd build && cmake .. && cmake --build .
 ```
 
 ### Common Issues and Solutions
