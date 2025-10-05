@@ -35,5 +35,9 @@ Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/
 <img width="648" height="483" alt="image" src="https://github.com/user-attachments/assets/61d6e5e8-d494-4904-a65b-d77b3fa1c878" />
 
 
+### UART
 
+- Disable Serial Console in raspi-config (Interface Options > Serial Port)
+- Check in /boot/config.txt that enable_uart=1 is active
+- The device /dev/serial0 is used for Serial3
 
