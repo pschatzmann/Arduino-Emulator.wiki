@@ -264,12 +264,11 @@ cmake --build . --target help
 
 # Verbose build output
 cmake --build . --verbose
+```
 
-# See all CMake variables (configure from the build directory)
-# from project root:
-mkdir -p build && cd build
-cmake -LH ..
+Run the following commands from inside the project root directory:
 
+```bash
 # Clean and rebuild
 rm -rf build && mkdir -p build && cd build && cmake .. && cmake --build .
 ```
