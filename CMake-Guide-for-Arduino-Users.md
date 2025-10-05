@@ -136,6 +136,7 @@ Run the produced binary from the `build` directory (path is relative to `build`)
 
 ```bash
 ./examples/blink/blink
+
 ```
 
 ## Common CMake Commands
