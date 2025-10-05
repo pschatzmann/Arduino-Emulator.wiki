@@ -41,3 +41,4 @@ Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/
 - Check in /boot/firmware/config.txt that enable_uart=1 is active
 - The device /dev/serial0 is used for Serial2 when using -USE_RPI
 
+<img width="870" height="407" alt="image" src="https://github.com/user-attachments/assets/7f7236cd-ae12-483c-9e62-bbf103cc109c" />
