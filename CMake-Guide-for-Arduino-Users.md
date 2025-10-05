@@ -43,8 +43,8 @@ This project provides custom CMake functions to simplify building Arduino-style 
 
 ```
 Arduino-Emulator/
-├── CMakeLists.txt                 # Main project configuration
-├── ArduinoLibrary.cmake          # Custom Arduino functions
+├── CMakeLists.txt                # Main project configuration
+├── Arduino.cmake                 # Custom Arduino functions
 ├── ArduinoCore-API/              # Arduino API headers
 ├── ArduinoCore-Linux/            # Linux implementation
 ├── examples/                     # Example sketches
