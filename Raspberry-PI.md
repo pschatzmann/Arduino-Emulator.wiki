@@ -3,7 +3,6 @@ You can run this emulator on an Rasperry PI
 
 - make sure that the -DUSE_RPI cmake option is set to ON
 - install libgpiod-dev (sudo apt install libgpiod-dev)
-- activate SPI and I2C with raspi-config
 
 ## Pinout
 
@@ -28,12 +27,15 @@ Here is the PulseView output of the [Blink Sketch](https://github.com/pschatzman
 
 ### SPI Sketch
 
+- activate SPI with raspi-config
+
 Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/wrapper/examples/spi/spi.ino)
 
 <img width="648" height="483" alt="image" src="https://github.com/user-attachments/assets/61d6e5e8-d494-4904-a65b-d77b3fa1c878" />
 
 ### I2C 
 - The sketch needs to be run with sudo
+- activate I2C with raspi-config
 
 Here is the PulseView output of the [I2C Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/main/examples/i2c/i2c.ino):
 
