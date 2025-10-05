@@ -37,7 +37,7 @@ By default the "/dev/spidev0.0" device is used. Here is the PulseView output of 
 - The sketch needs to be run with sudo
 - activate I2C with raspi-config
 
-Here is the PulseView output of the [I2C Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/main/examples/i2c/i2c.ino):
+By default the "/dev/i2c-1" device is used. Here is the PulseView output of the [I2C Sketch](https://github.com/pschatzmann/Arduino-Emulator/blob/main/examples/i2c/i2c.ino):
 
 <img width="875" height="114" alt="image" src="https://github.com/user-attachments/assets/66d116c2-6dba-47ef-8aee-e2f1bd2f1cac" />
 
