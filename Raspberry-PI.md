@@ -38,6 +38,6 @@ Here is the PulseView output of the [SPI Sketch](https://github.com/pschatzmann/
 ### UART
 
 - Disable Serial Console in raspi-config (Interface Options > Serial Port)
-- Check in /boot/config.txt that enable_uart=1 is active
-- The device /dev/serial0 is used for Serial3
+- Check in /boot/firmware/config.txt that enable_uart=1 is active
+- The device /dev/serial0 is used for Serial2 when using -USE_RPI
 
