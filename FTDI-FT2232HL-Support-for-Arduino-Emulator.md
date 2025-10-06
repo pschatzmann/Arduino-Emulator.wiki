@@ -306,42 +306,6 @@ void loop() {
   delay(1000);
 }
 ```
-### PWM
-#### Frequency Guide
-
-| Use Case | Recommended Hz | Notes |
-|----------|---------------|-------|
-| LED dimming | 200-1000 | Avoid visible flicker (>100 Hz) |
-| Motor control | 500-2000 | Balance between smoothness and accuracy |
-| Servo | 50 | Standard RC servo frequency |
-| Fan control | 25-100 | Low frequency for quiet operation |
-| Audio tone | 100-5000 | Limited quality, for beeps only |
-
-#### Jitter Guidelines
-
-| Jitter (µs) | Rating | Action |
-|-------------|--------|--------|
-| < 10 | Excellent | No action needed |
-| 10-50 | Good | Acceptable for most uses |
-| 50-100 | Fair | Consider optimization |
-| > 100 | Poor | Enable real-time priority or reduce frequency |
-
-#### Enable Real-Time Priority
-
-##### One-time setup (requires reboot):
-```bash
-sudo nano /etc/security/limits.conf
-# Add these lines (replace 'username'):
-username    soft    rtprio    99
-username    hard    rtprio    99
-```
-
-##### Verify after reboot:
-```bash
-ulimit -r
-# Should show: 99
-```
-
 ### SPI Communication
 ```cpp
 #include <SPI.h>
@@ -468,6 +432,41 @@ extern HardwareSetupFTDI FTDI;
 - Verify wiring: SCK, MOSI, MISO connections
 - Check SPI mode and clock settings
 - Ensure proper chip select timing
+#### 5. PWM
+##### Frequency Guide
+
+| Use Case | Recommended Hz | Notes |
+|----------|---------------|-------|
+| LED dimming | 200-1000 | Avoid visible flicker (>100 Hz) |
+| Motor control | 500-2000 | Balance between smoothness and accuracy |
+| Servo | 50 | Standard RC servo frequency |
+| Fan control | 25-100 | Low frequency for quiet operation |
+| Audio tone | 100-5000 | Limited quality, for beeps only |
+
+##### Jitter Guidelines
+
+| Jitter (µs) | Rating | Action |
+|-------------|--------|--------|
+| < 10 | Excellent | No action needed |
+| 10-50 | Good | Acceptable for most uses |
+| 50-100 | Fair | Consider optimization |
+| > 100 | Poor | Enable real-time priority or reduce frequency |
+
+##### Enable Real-Time Priority
+
+###### One-time setup (requires reboot):
+```bash
+sudo nano /etc/security/limits.conf
+# Add these lines (replace 'username'):
+username    soft    rtprio    99
+username    hard    rtprio    99
+```
+
+###### Verify after reboot:
+```bash
+ulimit -r
+# Should show: 99
+```
 
 ## Cross-Platform Build Instructions
 
