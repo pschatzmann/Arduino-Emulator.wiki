@@ -1,6 +1,6 @@
 ### Building the Project
-- [A CMake Guide for Arduino Users](https://github.com/pschatzmann/Arduino-Emulator/wiki/CMake-Guide-for-Arduino-Users)
 - [Installation Instructions](https://github.com/pschatzmann/Arduino-Emulator/wiki/Supported-Defines-and-Build-Instructions)
+- [A CMake Guide for Arduino Users](https://github.com/pschatzmann/Arduino-Emulator/wiki/CMake-Guide-for-Arduino-Users)
 ### The API
 - [The Logger](https://github.com/pschatzmann/Arduino-Emulator/wiki/The-Logger)
 - [The GPIO/SPI/I2C Hardware Abstraction](https://github.com/pschatzmann/Arduino-Emulator/wiki/Hardware-Abstraction)
