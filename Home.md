@@ -4,7 +4,7 @@
 ### The API
 - [The Logger](https://github.com/pschatzmann/Arduino-Emulator/wiki/The-Logger)
 - [The GPIO/SPI/I2C Hardware Abstraction](https://github.com/pschatzmann/Arduino-Emulator/wiki/Hardware-Abstraction)
-- [Class Documentation](https://pschatzmann.github.io/Arduino-Emulator/html/annotated.html)
+- [Class Documentation](https://pschatzmann.github.io/Arduino-Emulator/annotated.html)
 
 ### Platforms
 - [Raspberry PI](https://github.com/pschatzmann/Arduino-Emulator/wiki/Raspberry-PI)
