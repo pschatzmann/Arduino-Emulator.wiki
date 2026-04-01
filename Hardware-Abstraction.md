@@ -2,14 +2,14 @@
 
 We are using wrapper classes to provide a flexible, configurable functionality for
 
-- SPI ([SPIWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_s_p_i_wrapper.html) with the default object __SPI__)
-- I2C ([I2CWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_i2_c_wrapper.html) with the default object __Wire__)
-- GPIO ([GPIOWrapper](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_g_p_i_o_wrapper.html) with the default object __GPIO__)
+- SPI ([SPIWrapper](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_s_p_i_wrapper.html) with the default object __SPI__)
+- I2C ([I2CWrapper](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_i2_c_wrapper.html) with the default object __Wire__)
+- GPIO ([GPIOWrapper](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_g_p_i_o_wrapper.html) with the default object __GPIO__)
 
 In addition we provide the following initialization classes / objects to set up some consistent szenarios accross these objects:
 
-- [HardwareSetupRPI](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_hardware_setup_r_p_i.html) with the default object __RPI__
-- [HardwareSetupRemote](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_hardware_setup_remote.html) with the default object __Remote__
+- [HardwareSetupRPI](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_hardware_setup_r_p_i.html) with the default object __RPI__
+- [HardwareSetupRemote](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_hardware_setup_remote.html) with the default object __Remote__
 
 ### Impact of Compile Options
 
