@@ -1,4 +1,4 @@
-The emulator contains a logger that uses the [ArduinoLogger](https://pschatzmann.github.io/Arduino-Emulator/html/classarduino_1_1_arduino_logger.html) class that can be accessed via the __Logger__ object.
+The emulator contains a logger that uses the [ArduinoLogger](https://pschatzmann.github.io/Arduino-Emulator/classarduino_1_1_arduino_logger.html) class that can be accessed via the __Logger__ object.
 To set the output stream to Serial and log level to Warning you call:
 
 ```C++
