@@ -215,15 +215,6 @@ After UDP auto-discovery succeeds, the host:
 2. sets that endpoint as the UDP target
 3. sends `OK` as a 2-byte payload
 
-### Important handshake quirk
-
-The current implementation uses:
-
-`if (strncmp(buffer, "Arduino-Emulator", 16))`
-
-That condition is true when the strings are **different**, not when they match. So the current code treats a non-matching prefix as success and a matching prefix as `unknown command`.
-
-Because this document reflects the implementation, a compatible peer may need to account for that bug if it depends on the built-in handshake path.
 
 ## Minimal examples
 
