@@ -40,8 +40,7 @@ Remote.begin(Serial); // initialize Remote for GPIO, SPI and I2C
 ```
 will using Serial to communicate state changes.
 
-
-
+Further Info: See [Remote Protocol Reference](https://github.com/pschatzmann/Arduino-Emulator/wiki/Remote-Protocol-Reference).
 
 
 
