@@ -249,7 +249,6 @@ If you implement the peer side, make sure it:
 - knows the exact payload shape for each command
 - returns replies only for commands that expect them
 - returns the exact byte count expected by the caller
-- handles the handshake quirks if you use `HardwareSetupRemote`
 
 ## Source of truth
 
