@@ -9,6 +9,7 @@
 ### Platforms
 - [Raspberry PI](https://github.com/pschatzmann/Arduino-Emulator/wiki/Raspberry-PI)
 - [FTDI](https://github.com/pschatzmann/Arduino-Emulator/wiki/FTDI-FT2232HL-Support-for-Arduino-Emulator)
+- [Firmata](https://github.com/pschatzmann/Arduino-Emulator/wiki/Firmata)
 - [Jupyter](https://github.com/pschatzmann/Arduino-Emulator/wiki/Jupyter)
 - [Case-insensitive File Systems (Windows, OSX, WSL)
 ](https://github.com/pschatzmann/Arduino-Emulator/wiki/Case%E2%80%90insensitive-file-systems-(Windows,-OSX,-WSL))
